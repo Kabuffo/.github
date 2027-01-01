@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Kabuffo/.github/main/profile/kabuffo-github-banner.png" alt="Kabuffo. Your AI. Your PC. No cloud." width="100%">
+<img src="https://raw.githubusercontent.com/Kabuffo/.github/kabuffo-github-banner.png" alt="Kabuffo. Your AI. Your PC. No cloud." width="100%">
 
 ## Your coding agent, running on your own PC
 
