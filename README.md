@@ -1,5 +1,4 @@
-<img src="https://raw.githubusercontent.com/Kabuffo/.github/kabuffo-github-banner.png" alt="Kabuffo. Your AI. Your PC. No cloud." width="100%">
-
+<img src="https://raw.githubusercontent.com/Kabuffo/.github/main/kabuffo-github-banner.png" alt="Kabuffo. Your AI. Your PC. No cloud." width="100%">
 ## Your coding agent, running on your own PC
 
 Kabuffo is going to be a coding agent for AI models that run on your own machine. Your code stays with you, and there are no token costs.
